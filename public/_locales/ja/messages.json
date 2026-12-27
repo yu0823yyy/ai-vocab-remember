@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "AI Vocab Remember"
+  },
+  "extDescription": {
+    "message": "AIチャットで調べた知らない言葉・専門用語の聞きっぱなしを防ぎ、忘却曲線（SM-2）で復習できる拡張機能"
+  },
+  "cmdQuickSave": {
+    "message": "クリップボードの内容からクイック保存ウィンドウを開く"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "AI Vocab Remember"
+  },
+  "extDescription": {
+    "message": "Save unfamiliar terms, concepts, and formulas from AI chats and review them with SM-2 spaced repetition."
+  },
+  "cmdQuickSave": {
+    "message": "Open quick-save window pre-filled from clipboard"
+  }
+}
